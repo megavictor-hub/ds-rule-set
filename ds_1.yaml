@@ -1,0 +1,50 @@
+payload:
+  # Основные домены Discord
+  - DOMAIN-SUFFIX,discord.com
+  - DOMAIN-SUFFIX,www.discord.com
+  - DOMAIN-SUFFIX,discordapp.com
+  - DOMAIN-SUFFIX,www.discordapp.com
+  - DOMAIN-SUFFIX,discord.gg
+  - DOMAIN-SUFFIX,dis.gd
+  - DOMAIN-SUFFIX,discord.gift
+  - DOMAIN-SUFFIX,discord.gifts
+  - DOMAIN-SUFFIX,discord.media
+  - DOMAIN-SUFFIX,discordapp.net
+  - DOMAIN-SUFFIX,discordcdn.com
+  - DOMAIN-SUFFIX,discordapp.io
+
+  # CDN и медиа
+  - DOMAIN,discord-attachments-uploads-prd.storage.googleapis.com
+  - DOMAIN-SUFFIX,cdn.discordapp.com
+  - DOMAIN-SUFFIX,media.discordapp.net
+  - DOMAIN-SUFFIX,images.discordapp.net
+  - DOMAIN-SUFFIX,images-ext-1.discordapp.net
+  - DOMAIN-SUFFIX,images-ext-2.discordapp.net
+  - DOMAIN-SUFFIX,images-ext-3.discordapp.net
+  - DOMAIN-SUFFIX,images-ext-4.discordapp.net
+  - DOMAIN-SUFFIX,images-ext-5.discordapp.net
+  - DOMAIN-SUFFIX,dl.discordapp.net
+  - DOMAIN-SUFFIX,dl2.discordapp.net
+  - DOMAIN-SUFFIX,canary.dl2.discordapp.net
+  - DOMAIN-SUFFIX,ptb.dl2.discordapp.net
+  - DOMAIN-SUFFIX,stable.dl2.discordapp.net
+
+  # Activities и важные сервисы
+  - DOMAIN-SUFFIX,discordsays.com
+  - DOMAIN-SUFFIX,discord-activities.com
+  - DOMAIN-SUFFIX,discordactivities.com
+  - DOMAIN-SUFFIX,discordpartygames.com
+  - DOMAIN-SUFFIX,airhorn.solutions
+  - DOMAIN-SUFFIX,airhornbot.com
+  - DOMAIN-SUFFIX,bigbeans.solutions
+  - DOMAIN-SUFFIX,watchanimeattheoffice.com
+
+  # Дополнительно
+  - DOMAIN-SUFFIX,discord.co
+  - DOMAIN-SUFFIX,discord.design
+  - DOMAIN-SUFFIX,discord.dev
+  - DOMAIN-SUFFIX,discord.new
+  - DOMAIN-SUFFIX,discord.store
+  - DOMAIN-SUFFIX,discord.tools
+  - DOMAIN-SUFFIX,discordstatus.com
+  - DOMAIN-SUFFIX,hammerandchisel.ssl.zendesk.com

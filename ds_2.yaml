@@ -1,0 +1,15 @@
+payload:
+  # Основные + Voice
+  - DOMAIN-SUFFIX,discord.com
+  - DOMAIN-SUFFIX,discord.gg
+  - DOMAIN-SUFFIX,discordapp.com
+  - DOMAIN-SUFFIX,discordapp.net
+  - DOMAIN-SUFFIX,dl2.discordapp.net
+  - DOMAIN-SUFFIX,media.discordapp.net
+  - DOMAIN-SUFFIX,discord.media
+
+  # Важные IP диапазоны (Cloudflare + Discord)
+  - IP-CIDR,104.16.0.0/12,no-resolve
+  - IP-CIDR,172.64.0.0/13,no-resolve
+  - IP-CIDR,162.158.0.0/15,no-resolve
+  - IP-CIDR,66.22.192.0/18,no-resolve
